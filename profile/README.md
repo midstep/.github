@@ -6,6 +6,6 @@
 
 換個底色，放大看看。逐一保留、清除或填補，再下載副本。圖片留在瀏覽器裡。
 
-**[開啟練習圖 ↗](https://midstep.github.io/png-check/)**　·　[下載離線版](https://github.com/midstep/png-check/releases/download/v0.1.1/png-check-0.1.1.zip)　·　[使用說明](https://github.com/midstep/png-check)　·　[回報問題](https://github.com/midstep/png-check/issues/new?template=report.yml)
+**[開啟練習圖](https://midstep.github.io/png-check/)** · [下載離線版](https://github.com/midstep/png-check/releases/download/v0.1.1/png-check-0.1.1.zip) · [說明](https://github.com/midstep/png-check) · [回報](https://github.com/midstep/png-check/issues/new?template=report.yml)
 
 [Open PNG Inspector](https://midstep.github.io/png-check/) and choose **EN** to review stray pixels and tiny holes before saving a copy. [English guide](https://github.com/midstep/png-check#english)
