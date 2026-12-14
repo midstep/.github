@@ -1,15 +1,13 @@
-![半步 Midstep｜水岸晨光裡，一隻回頭的鳥抬起一隻腳。](https://raw.githubusercontent.com/midstep/.github/main/profile/tide.png)
+![半步 Midstep｜一隻腳已經落地，另一隻還抬著。](https://raw.githubusercontent.com/midstep/.github/main/profile/tide.png)
 
-### 透明 PNG 檢查　<sub>PNG Inspector</sub>
+### 半步工作室　<sub>Midstep Studio</sub>
 
-貼圖旁邊多了一點。是筆尖漏下的顏色，還是刻意留下的星光？
+半步從學畫畫開始。最初想畫好一個角色，第一道功課卻是看清楚，一塊白布怎麼離開桌面。
 
-換個底色，放大看看。逐一保留、清除或填補，再下載副本。圖片留在瀏覽器裡。
+有些差別很難用一句話說明。畫兩張稿並排看，把兩種做法放進同一個例子裡試，或者寫一個讓人親手調整的工具，往往就看得出來了。半步的創作在圖像設計、研究和軟體之間來回。
 
-**[開啟練習圖](https://midstep.github.io/png-check/)** · [下載離線版](https://github.com/midstep/png-check/releases/download/v0.1.1/png-check-0.1.1.zip) · [說明](https://github.com/midstep/png-check) · [回報](https://github.com/midstep/png-check/issues/new?template=report.yml)
+第一次打開一件作品，或許只是好奇。更希望隔了一陣子，當你又遇見同樣的事，還會想起它，回來再用一次。
 
-[Open PNG Inspector](https://midstep.github.io/png-check/) and choose **EN** to review stray pixels and tiny holes before saving a copy. [English guide](https://github.com/midstep/png-check#english)
+**[走進工作室](https://midstep.github.io/)**　·　[作品目錄](https://midstep.github.io/works/)　·　[公開留言](https://github.com/midstep/.github/issues)
 
----
-
-[公開留言 · Leave a note](https://github.com/midstep/.github/issues)
+[Midstep Studio](https://midstep.github.io/?lang=en) began with drawing. We use visual design, research and software to make subtle differences easier to see and try. [Browse our work](https://midstep.github.io/works/?lang=en)
